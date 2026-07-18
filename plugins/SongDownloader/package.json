@@ -1,14 +1,16 @@
 {
-	"name": "Song Downloader",
-	"description": "Download tidal songs as FLAC files.",
-	"homepage": "https://github.com/Inrixia/luna-plugins#SongDownloader",
+	"name": "Song Downloader (ElVigilante)",
+	"version": "1.6.1",
+	"description": "Download Tidal songs as FLAC with the user's own tagging convention (ported from their tiddl-elvigilante fork, not upstream tiddl): artist separator, featured from /contributors, .lrc sidecar and fullwidth sanitization.",
+	"homepage": "https://github.com/np3ir/songdownloader-store",
 	"author": {
-		"name": "Inrixia",
-		"url": "https://github.com/Inrixia",
-		"avatarUrl": "https://2.gravatar.com/avatar/eeaffef9eb9b436dccc58c6c44c9fe8c3528e83e3bf64e1c736a68dbe8c097d3"
+		"name": "ElVigilante",
+		"url": "https://github.com/np3ir",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/53929508?v=4"
 	},
 	"main": "./src/index.ts",
 	"dependencies": {
-		"sanitize-filename": "^1.6.3"
+		"mediabunny": "^1.50.8",
+		"node-taglib-sharp": "^6.0.3"
 	}
 }
